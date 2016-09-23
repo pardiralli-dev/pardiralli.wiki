@@ -29,7 +29,7 @@ We will decide when something is “done” when
 * The team members all need to agree that a task has been completed with sufficient quality;
 * The client will be introduced to the solution and they will need to confirm it as being completed as well.
 
-_How are we internally going to build the accepted solution: _
+_How are we internally going to build the accepted solution:_
 * Priit will be responsible for creating an issue in the issue tracker for a task.
 * We will decide in unison who will be the assignee (the person who implements the task), unless there’s a volunteer.
 * We will test the implementation according to the nature of the implementation.
