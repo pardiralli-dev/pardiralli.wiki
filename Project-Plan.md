@@ -43,3 +43,16 @@ _How do we gather feedback from the customer and/or end users:_
 We will gather feedback from the client during our meetings and communications thourgh Skype and e-mail. We will attend a meeting in October, in which there are more people than our immediate contact from the client’s side and present what we have done so far there.
 
 As the system will be released after the end of the course “Software Project”, we cannot gather feedback from the end users.
+
+
+| Task description | Time Estimation | Assignee  |  iteration |
+| ------------- |-------------|-----| -----|
+|Imeplementing the Swedbank bank link |15h|Priit, Kaspar|2|
+|Imeplementing the SEB bank link|15h|Kaspar|2|
+|Creating the input fields for the user|14h|Tuule|2|
+|Designing the UI for the user|11h|Tuule|3|
+|Designing the UI for the administrator|15h|Tuule, Mari|3|
+|Calculating statistics for the admin to see|6h|Mari|4|
+|Search system for the admin: they can find a certain purchase by some of the donator’s data, e.g. by item’s serial number|20h|Priit|4|
+|Automatic confirmation emails|30h|Priit, Mari, Tuule|3|
+
