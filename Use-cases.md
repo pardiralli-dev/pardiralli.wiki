@@ -15,6 +15,8 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * The service is available and all systems (Pardiralli web store and its database) are operating normally. 
 * The user is on the main page of the web store.
 
+**Mockup:** [web store mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/ad64222d5)
+
 **Basic flow:**
 * **1.** The user enters the personal information of an owner-to-be (OTB, the person whom the item buyer wants to buy the item for).
     * The user enters the OTB’s first name to the “Eesnimi” text area.
@@ -53,6 +55,8 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 **Primary actor:** Administrator (admin).
 
+**Mockup:** [query mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/aab583612)
+
 **Preconditions:**
 * Pardiralli web store and database are operating normally.
 * The admin has loggen in and is located at the admin page.
@@ -78,6 +82,8 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 **Description:**  Admin needs to find out how many items have been sold in the last two days.
 
 **Primary actor:** Administrator (admin).
+
+**Mockup:** [statistics mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/a962c3528)
 
 **Preconditions:**
 * Pardiralli web store and database are operating normally.
