@@ -5,6 +5,7 @@ We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter 
 ### Iterations
 
 #### I iteration
+Deadline: September 26th 2016
 Pages relating to the 1st iteration:
 * [Glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glossary)
 * [Project Plan](https://github.com/pardiralli-dev/pardiralli/wiki/Project-Plan)
