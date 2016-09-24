@@ -63,7 +63,7 @@
     * Alternative: empty table appears if no item with the given serial number has been sold.
 
 **Functional requirements covered:**
-* [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
+* [F8](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
 
 
 
