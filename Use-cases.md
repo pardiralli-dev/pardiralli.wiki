@@ -66,4 +66,25 @@
 * [F8](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
 
 
+# Use case 3
+
+**Name:** Finding the total number of sold items in the last two days
+
+**Description:**  Admin needs to find out how many items have been sold in the last two days.
+
+**Primary actor:** Administrator (admin).
+
+**Preconditions:**
+* Pardiralli web store and database are operating normally.
+* The admin has loggen in and is located at the admin page.
+
+**Basic flow:**
+* **1.** Admin selects “Päev” under chart “Müüdud parte”
+* **2.** Admin selects “2” from “Vali ajavahemik” under the chart“ Müüdud parte” 
+
+**Functional requirements covered:**
+* [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
+
+
+
 
