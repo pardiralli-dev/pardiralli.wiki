@@ -47,12 +47,34 @@ As the system will be released after the end of the course “Software Project�
 
 | Task description | Time Estimation | Assignee  |  iteration |
 | ------------- |-------------|-----| -----|
-|Imeplementing the Swedbank bank link |15h|Priit, Kaspar|2|
-|Imeplementing the SEB bank link|15h|Kaspar|2|
+|Implementing the Swedbank bank link|15h|Priit, Kaspar|3|
+|Implementing the SEB bank link|15h|Kaspar, Priit|3|
+|Implementing the LHV bank link|15h||Tuule, Mari|3|
+|Implementing the Nordea bank link|15h|Tuule, Mari|3|
+|Creating database schema for web store|5h|Priit, Tuule|2|
+|Creating database schema for administration management|5h|Priit, Tuule|2|
+|Map Hibernate to database|7h|Priit, Tuule, Mari|2|
+|Set up Spring|10h|Kaspar, Priit|1|
+|Set up Heroku|2h|Mari, Tuule|2|
+|Integrate GitHub with Heroku|5h|Mari, Tuule|2|
+|Web store tests|5h|Mari, Priit|4|
+|Admin page tests|3h|Kaspar, Priit|4|
+|Forward engineer database schema into database|1h|Tuule, Mari|2|
+|Database roles and access|1h|Tuule|3|
+|Web store exception handling|10h|Kaspar|3|
+|Web store invalid input handling|3h|Priit|3|
+|Web store user input verification|4h|Priit|2|
+|Setting up SMS confirmation|20h|Priit, Kaspar|4|
+|Setting up email confirmation|10h|Tuule, Mari|3|
+|Integrating web store with Paadiralli home page|2h|Tuule, Mari|4|
+|Setting up web store to live server|20h|Mari, Kaspar|4|
+|Setting up live database|10h|Tuule|4|
+|Database testing|10h|Tuule, Priit|4|
+|Web store load tests|10h|Mari, Priit|4|
+|HTML and CSS validation|1h|Priit|4|
 |Creating the input fields for the user|14h|Tuule|2|
-|Designing the UI for the user|11h|Tuule|3|
-|Designing the UI for the administrator|15h|Tuule, Mari|3|
-|Calculating statistics for the admin to see|6h|Mari|4|
-|Search system for the admin: they can find a certain purchase by some of the donator’s data, e.g. by item’s serial number|20h|Priit|4|
-|Automatic confirmation emails|30h|Priit, Mari, Tuule|3|
+|Designing the UI for the user|11h|Tuule|2|
+|Designing the UI for the administrator|15h|Tuule, Mari|2|
+|Calculating statistics for the admin to see|6h|Mari|2|
+|Search system for the admin: they can find a certain purchase by some of the donator’s data, e.g. by item’s serial number|9h|Priit, Kaspar|2|
 
