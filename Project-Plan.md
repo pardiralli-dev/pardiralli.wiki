@@ -46,6 +46,8 @@ As the system will be released after the end of the course â€œSoftware Projectâ€
 
 ### Scope
 
+Note that the time estimation is approximate.
+
 | Task description | Time Estimation | Assignee  |  iteration |
 | ------------- |-------------|-----| -----|
 |Set up Spring|10h|Kaspar, Priit|1|
