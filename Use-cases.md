@@ -38,7 +38,32 @@
 
 **Functional requirements covered:**
 
-[F1, F2, F3, F4, F5](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#functional-requirements)
+* [F1, F2, F3, F4, F5](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#functional-requirements)
+
+# Use case 2
+
+**Name:** Finding information about a sold item, given the item’s serial number
+
+**Description:** After the Pardiralli event the organizer needs to find out the item X owner's first name, last name, phone number and buyer’s email given the item’s serial number.
+
+**Primary actor:** Administrator (admin).
+
+**Preconditions:**
+* Pardiralli web store and database are operating normally.
+* The admin has loggen in and is located at the admin page.
+* Item with the given serial number has been sold before the event.
+
+**Basic flow:**
+* **1.** Admin clicks on “Otsing”.
+* **2.** Admin clicks on the search bar (“Otsi pardinumbrit”) and writes the item’s serial number.
+* **3.** Admin clicks on “Otsi”.
+    * Alternative: 500 ms after admin has finished typing the item’s serial ID an AJAX request will be sent to server given that JavaScript is activated in the admin’s browser.
+    * Alternative: admin presses key “enter”.
+* **4.** Table with owner’s first name, last name, phone number and buyer’s email address will appear in one row.
+    * Alternative: empty table appears if no item with the given serial number has been sold.
+
+**Functional requirements covered:**
+* [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
 
 
 
