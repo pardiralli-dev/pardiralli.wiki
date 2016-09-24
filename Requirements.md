@@ -1,5 +1,58 @@
 ## Definitions
+* By “web store” or “Pardiralli web store” we mean the web application we are developing.
+* By “item” we mean a physical rubber duck.
+* By “buying an item” we mean paying some amount of money in exchange for a serial number that is mapped to one item.
+* By “item buyer” we mean a person who paid for one or more items.
+* By “item owner” we mean a person who is registered as the owner of an item. Note that this may not be the same person as the item buyer.
+* By “regular user” we mean a user of the web application who is not an administrating user.
+* By “administrating user” we mean the user who has access to information about every purchase made by a regular user: the serial numbers of the bought items, their owners and buyers.
+* By “admin page” we mean the subpage of the web store, which can only be accessed by the administrating user after logging in to the web store. 
+* By “text content” we mean formatted text.
+
 ## Functional requirements
+
+### _Regular users_
+
+F1) Regular users must be able to purchase one or more items through the Pardiralli web store.
+
+F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s).
+
+F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each item.
+
+F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items.
+
+F5) Regular users must be able to enter an e-mail address where the information about the purchase will be sent. 
+* The email address is entered twice for verification.
+* Purchase information sent to the item buyer via e-mail must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
+
+F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
+* The item counter must show the number of items, which have been purchased so far. 
+* The donation counter must show the amount of money that has been donated so far by purchasing the items.
+
+### _Administrating user_
+
+F7) Administrating user must be able to log in.
+* After logging in, they will see a page called “Administraatori valikud” which users that have not logged in cannot see.
+* Note that user management is covered by a different project.
+
+F8) Administrating user must be able to search an item’s information on the admin page using the item’s serial number.
+* Item information contains the item owner’s first name, last name and phone number and the item buyer’s national identification code and email.
+
+F9) Administrating user must see statistics about sales.
+* Charts about how many items have been sold in n days, weeks, months where n = 1,2,3…31
+* Charts about how much has been donated in n days, weeks, months where n = 1,2,3…31
+
+
+### _General_
+
+F10) After the item purchase transaction, the Pardiralli web application must receive the buyer's national identification code from bank.
+
+### _Nice to have_
+
+F11) Purchase confirmation is sent to the buyer by a SMS.
+
+
+
 ## Non-functional requirements
 
 NF1) Pardiralli web store must be able to service 5000 buyers a day.
