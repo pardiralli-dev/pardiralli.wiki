@@ -25,7 +25,7 @@ _How and using what materials the customer is going to understand what we are go
 _How do we determine that the customer is accepting your solution proposal:_
 We will put together an initial proposal on ourselves; asking questions from the customer where necessary. We will present the proposal to them. They will tell us what needs to be changed and we will implement the changes within the proposal. Once the client is satisfied, we will start implementing the proposal.
 
-We will decide when something is “done” when
+_We will decide when something is “done” when_
 * The team members all need to agree that a task has been completed with sufficient quality;
 * The client will be introduced to the solution and they will need to confirm it as being completed as well.
 
@@ -46,7 +46,7 @@ As the system will be released after the end of the course “Software Project�
 
 ### Scope
 
-Note that the time estimation is approximate.
+Note that the time estimations are approximate.
 
 | Task description | Time Estimation | Assignee  |  iteration |
 | ------------- |-------------|-----| -----|
