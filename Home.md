@@ -21,8 +21,6 @@ Team meetings took 8 hours altogether.
 
 In total, 63 person-hours were spent to complete the first iteration. 
 
-Individually: 7 ph
-
 ### Introduction and outline
 
 As part of the course “Software project” we - Tuule, Mari, Kaspar and Priit - are building a new payment system for the Pardiralli (Duck Race) event organised by Eesti Vähihaigete Laste Vanemate Liit (The Union for Parents of Children with Cancer in Estonia, henceforth EVLVL).
