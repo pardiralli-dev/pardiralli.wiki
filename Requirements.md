@@ -60,7 +60,7 @@ NF6) The web store shall support the following browsers: MS Edge 13, Firefox 45,
 
 NF7) In case of unsupported POST and GET requests the web store must return HTTP status code 404. (Security)
 
-NF8) It should take less than a minute for first-time users to enter the required information  to buy one item and click on the bank link.
+NF8) It should take less than a minute for first-time users to enter the required information to buy one item and click on the bank link.
 
 NF9) CSS files written by developers shall have no more than 5 CSS errors measured by the W3C CSS Validation Service. 
 
@@ -75,3 +75,9 @@ NF10) The web store is well-documented:
     * The user guide briefly explains the process of purchasing items. 
 
 * Project vision, overview, functional and non-functional requirements are documented.
+
+## Mock-up
+
+The initial mock-up can be found here: [mock-up](https://app.moqups.com/tuules69/IcawtkLkJG/view).
+
+Note that the mock-up consists of three pages which can be switched with the arrows in the upper right corner of the page. Do note also that there is one page not present due to the fact that it's design is most likely trivial: namely, after a regular user who wishes to purchase items has inserted all the necessary information and pressed the "Osta" button, they are directed to a page where they see a summary of their purchase, the sum they need to pay and the bank links from which they have to choose.
