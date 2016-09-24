@@ -2,6 +2,15 @@
 
 We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter world. Every summer, the pro bono event [Pardiralli](https://www.pardiralli.ee/) a.k.a. “Duck Race” takes place in Tallinn to help children with cancer. For this, every good soul can donate to the cause: we want to help make sure that all those who donate can do so with no problems whatsoever and are left with the warm feeling that comes with carrying out a good deed.
 
+### Iterations
+
+#### I iteration
+Pages relating to the 1st iteration:
+* [Glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glossary)
+* [Project Plan](https://github.com/pardiralli-dev/pardiralli/wiki/Project-Plan)
+* [Requirements](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements)
+* [Use cases](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases)
+
 ### Introduction and outline
 
 As part of the course “Software project” we - Tuule, Mari, Kaspar and Priit - are building a new payment system for the Pardiralli (Duck Race) event organised by Eesti Vähihaigete Laste Vanemate Liit (The Union for Parents of Children with Cancer in Estonia, henceforth EVLVL).
