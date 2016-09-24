@@ -13,6 +13,15 @@ Pages relating to the 1st iteration:
 * [Requirements](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements)
 * [Use cases](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases)
 
+**Time expenditure**
+(in ph - person hours)
+
+The whole team
+* Meeting with the client: 1 ph
+* Team meetings: 8 ph
+
+Individually: 7 ph
+
 ### Introduction and outline
 
 As part of the course “Software project” we - Tuule, Mari, Kaspar and Priit - are building a new payment system for the Pardiralli (Duck Race) event organised by Eesti Vähihaigete Laste Vanemate Liit (The Union for Parents of Children with Cancer in Estonia, henceforth EVLVL).
