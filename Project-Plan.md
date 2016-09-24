@@ -44,6 +44,7 @@ We will gather feedback from the client during our meetings and communications t
 
 As the system will be released after the end of the course “Software Project”, we cannot gather feedback from the end users.
 
+### Scope
 
 | Task description | Time Estimation | Assignee  |  iteration |
 | ------------- |-------------|-----| -----|
