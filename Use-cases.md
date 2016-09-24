@@ -1,3 +1,8 @@
+# Definitions
+
+Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glossary).
+
+
 # Use case 1
 
 **Name:** Buying items
