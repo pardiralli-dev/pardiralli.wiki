@@ -14,11 +14,12 @@ Pages relating to the 1st iteration:
 * [Use cases](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases)
 
 **Time expenditure**
-(in ph - person hours)
 
-The whole team
-* Meeting with the client: 1 ph
-* Team meetings: 8 ph
+Three of us met with the client for one hour.
+The time spent on individual work was 7 hours for each team member.
+Team meetings took 8 hours altogether. 
+
+In total, 63 person-hours were spent to complete the first iteration. 
 
 Individually: 7 ph
 
