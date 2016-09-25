@@ -38,7 +38,7 @@ F9) Administrating user must see statistics about sales.
 
 ### _General_
 
-F10) After the item purchase transaction, the Pardiralli web application must receive the buyer's national identification code from bank.
+F10) After the item purchase transaction, the Pardiralli web application must receive the buyer's national identification code from the bank.
 
 ### _Nice to have_
 
@@ -54,11 +54,11 @@ NF2) First time administrating user must be able to find the information about t
 
 NF3) An administrative query shall take no longer than one second to complete on 500 kb/s bandwidth.
 
-NF4) After a successful purchase of the item(s) from Pardiralli web store a notification of the transaction must be sent after no more than 5 minutes after the purchase. (Performance)
+NF4) After a successful purchase of the item(s) from Pardiralli web store a notification of the transaction must be sent after no more than 5 minutes after the purchase.
 
 NF6) The web store shall support the following browsers: MS Edge 13, Firefox 45, Chrome 50. 
 
-NF7) In case of unsupported POST and GET requests the web store must return HTTP status code 404. (Security)
+NF7) In case of unsupported POST and GET requests the web store must return HTTP status code 404.
 
 NF8) It should take less than a minute for first-time users to enter the required information to buy one item and click on the bank link.
 
@@ -80,4 +80,4 @@ NF10) The web store is well-documented:
 
 The initial mock-up can be found here: [mock-up](https://app.moqups.com/tuules69/IcawtkLkJG/view).
 
-Note that the mock-up consists of three pages which can be switched with the arrows in the upper right corner of the page. Do note also that there is one page not present due to the fact that it's design is most likely trivial: namely, after a regular user who wishes to purchase items has inserted all the necessary information and pressed the "Osta" button, they are directed to a page where they see a summary of their purchase, the sum they need to pay and the bank links from which they have to choose.
+Note that the mock-up consists of three pages which can be switched with the arrows in the upper right corner of the page. Do note also that there is one page not present due to the fact that its design is most likely trivial: namely, after a regular user who wishes to purchase items has inserted all the necessary information and pressed the "Osta" button, they are directed to a page where they see a summary of their purchase, the sum they need to pay and the bank links from which they have to choose.
