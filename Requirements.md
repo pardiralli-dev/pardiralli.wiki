@@ -14,9 +14,9 @@ F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each
 
 F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items.
 
-F5) Regular users must be able to enter an e-mail address where the information about the purchase will be sent. 
+F5) Regular users must be able to enter an email address where the information about the purchase will be sent. 
 * The email address is entered twice for verification.
-* Purchase information sent to the item buyer via e-mail must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
+* Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
 
 F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
 * The item counter must show the number of items, which have been purchased so far. 
