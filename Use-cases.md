@@ -42,7 +42,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **7.**  The user clicks on a bank link and proceeds with actions required by the bank to make the donation. 
     * Alternative: The user presses the “Tagasi” button to return to the web store’s main page to edit any previously entered information.
 * **8.**  The donation is a success and a confirmation e-mail is sent to the user’s e-mail. The confirmation e-mail contains the purchase information: the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
-    * Alternative: The bank returns a negative answer and user is notified of the failure.
+    * Alternative: The bank returns a negative answer and the user is notified of the failure.
 
 **Functional requirements covered:**
 
