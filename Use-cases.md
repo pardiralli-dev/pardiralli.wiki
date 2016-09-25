@@ -37,7 +37,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **3.** The donation sum for that OTB is shown after the label “Summa: ”. The total donation sum made by the user is shown after the label “Summa kokku: ”.
 * **4.** Possibility: The user presses the “+ Lisa inimene” button to add another OTB. The user repeats steps number 1 and 2.
 * **5.** The user enters their email to the “E-mail” text area and “Kinnita e-maili” text area.
-    * If the entered e-mails are not the same, the message “E-mailid ei kattu! Sisestage uuesti.” appears and the user repeats step 5.
+    * If the entered e-mails are not the same, the message “E-mailid ei kattu! Sisestage uuesti.” appears and the user repeats step 5 until the emails match.
 * **6.**  The user presses the “Osta” button and is directed to the page where they can choose between bank links (Swedbank, LHV, Nordea and SEB bank links).
 * **7.**  The user clicks on a bank link and proceeds with actions required by the bank to make the donation. 
     * Alternative: The user presses the “Tagasi” button to return to the web store’s main page to edit any previously entered information.
