@@ -31,7 +31,8 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
     * The user clicks on the increase button (marked with “+”) next to the “Ühe pardi hind” text area, which has a default value of 5, to increase the price per duck.
         * The price (€) increases as follows (by clicking on the increase button): 5 -> 10 -> 25 -> 50 -> 100.
         * User repeats the previous step (if the price is 100 euros, the price will not increase by pressing the increase button).
-        * Alternative: The user clicks on the decrease button (marked with “-”) next to the “Ühe pardi hind” text area to decrease the price for each duck by 5 euros.
+        * Alternative: The user clicks on the decrease button (marked with “-”) next to the “Ühe pardi hind” text area to decrease the price for each duck.
+            * The price (€) decreases as follows (by clicking on the decrease button): 100 -> 50 -> 25 -> 10 -> 5.
             * If the number in the text area is 5, then clicking on the decrease button will not decrease the price.
 * **3.** The donation sum for that OTB is shown after the label “Summa: ”. The total donation sum made by the user is shown after the label “Summa kokku: ”.
 * **4.** Possibility: The user presses the “+ Lisa inimene” button to add another OTB. The user repeats steps number 1 and 2.
