@@ -60,17 +60,16 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 **Preconditions:**
 * Pardiralli web store and database are operating normally.
-* The admin has loggen in and is located at the admin page.
+* The admin has logged in and is located at the admin page.
 * Item with the given serial number has been sold before the event.
 
 **Basic flow:**
 * **1.** Admin clicks on “Otsing”.
 * **2.** Admin clicks on the search bar (“Otsi pardinumbrit”) and writes the item’s serial number.
 * **3.** Admin clicks on “Otsi”.
-    * Alternative: 500 ms after admin has finished typing the item’s serial ID an AJAX request will be sent to server given that JavaScript is activated in the admin’s browser.
-    * Alternative: admin presses key “enter”.
+    * Alternative: 500 ms after admin has finished typing the item’s serial ID an AJAX request will be sent to the server given that JavaScript is activated in the admin’s browser.
+    * Alternative: admin presses the “enter” key.
 * **4.** Table with owner’s first name, last name, phone number and buyer’s email address will appear in one row.
-    * Alternative: empty table appears if no item with the given serial number has been sold.
 
 **Functional requirements covered:**
 * [F8](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
@@ -88,11 +87,11 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 **Preconditions:**
 * Pardiralli web store and database are operating normally.
-* The admin has loggen in and is located at the admin page.
+* The admin has logged in and is located at the admin page.
 
 **Basic flow:**
-* **1.** Admin selects “Päev” under chart “Müüdud parte”
-* **2.** Admin selects “2” from “Vali ajavahemik” under the chart“ Müüdud parte” 
+* **1.** Admin selects “Päev” under chart “Müüdud parte”.
+* **2.** Admin selects “2” from “Vali ajavahemik” under the chart “Müüdud parte”. 
 
 **Functional requirements covered:**
 * [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
