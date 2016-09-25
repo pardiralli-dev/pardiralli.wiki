@@ -1,6 +1,6 @@
 ### Vision
 
-We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter world. Every summer, the pro bono event [Pardiralli](https://www.pardiralli.ee/) a.k.a. “Duck Race” takes place in Tallinn to help children with cancer. For this, every good soul can donate to the cause: we want to help make sure that all those who donate can do so with no problems whatsoever and are left with the warm feeling that comes with carrying out a good deed.
+We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter world. Every summer, the pro bono event [Pardiralli](https://www.pardiralli.ee/) a.k.a. “Duck Race” takes place in Tallinn to help children with cancer. For this, every good soul can donate to the cause: we want to help make sure that all those who donate can do so with no problems whatsoever and are left with the warm feeling that comes with carrying out a good deed. We aim to create a web application that allows people to do so.
 
 ### Iterations
 
@@ -31,8 +31,8 @@ If you were to google Pardiralli today, you would see that they already have a p
 * Furthermore, with the current system, one cannot buy more than one duck at a time, making the process of purchasing more rubber ducks tedious and potentially deterring people from purchasing more than one rubber duck.
 
 There are two user groups for the application:
-* Administrating users - they will want to edit the content of the site and see an overview of duck purchases.
-* Regular users - they will want to receive information about the event and purchase ducks for it.
+* Administrating users - they will want to see an overview of duck purchases for certain time periods.
+* Regular users - they will want to purchase ducks for the event.
 
-All in all, the project aims to create a visually pleasing and easily manageable web application that will support buying rubber ducks for the event without problems and that will provide its users with logically presented information about the event.
+All in all, the project aims to create a visually pleasing and easily manageable web application that will support buying rubber ducks for the event without problems.
 
