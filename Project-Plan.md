@@ -10,7 +10,7 @@ We meet with our mentor every Thursday at 9:25 AM.
 ### Project roles
 **Priit** is our (project) leader. He will make sure we get everything done by deadlines; he will also be responsible for updating the milestones and issues in the issue tracker.
 
-**Tuule** is the communications manager: she will whisper with the wind, talk with ghosts even. But more mundanely, she will be responsible for communicating with our client, mentor and anyone else who needs communicating with.
+**Tuule** is the communications manager: she will be responsible for communicating with our client, mentor and anyone else who needs communicating with.
 
 **Mari** is responsible for all things written down: she will make sure all documentation is on point and can be found within the project wiki.
 
