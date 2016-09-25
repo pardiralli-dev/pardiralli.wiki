@@ -25,7 +25,7 @@ F6) Regular users must be able to view the item counter and the donation counter
 ### _Administrating user_
 
 F7) Administrating user must be able to log in.
-* After logging in, they will see a page called “Administraatori valikud” which users that have not logged in cannot see.
+* After logging in, they will see a page called “Administraatori valikud” which users who have not logged in cannot see.
 * Note that user management is covered by a different project.
 
 F8) Administrating user must be able to search an item’s information on the admin page using the item’s serial number.
