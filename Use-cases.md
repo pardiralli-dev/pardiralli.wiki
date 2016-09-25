@@ -18,7 +18,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 **Mockup:** [web store mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/ad64222d5)
 
 **Basic flow:**
-* **1.** The user enters the personal information of an owner-to-be (OTB, the person whom the item buyer wants to buy the item for).
+* **1.** The user enters the personal information of an owner-to-be (OTB, the person for whom the item buyer wants to buy the item).
     * The user enters the OTB’s first name to the “Eesnimi” text area.
     * The user enters the OTB’s last name to the “Perekonnanimi” text area.
     * The user enters the OTB’s phone number to the “Telefoninumber” text area.
