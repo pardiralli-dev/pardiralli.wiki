@@ -34,7 +34,7 @@ _How are we internally going to build the accepted solution:_
 * We will decide in unison who will be the assignee (the person who implements the task), unless there’s a volunteer.
 * We will test the implementation according to the nature of the implementation.
 * Kaspar will be responsible for making sure the code is good enough.
-* Validation will be handled by Tuule
+* Validation will be handled by Tuule and Mari 
 * Verification will be handled by Kaspar and Priit
 
 _When do we consider something ready to be published to the customer for review:_ We will demo our solution to the customer if every member of the development team is satisfied with the proposed solution and thinks it is presentable enough in order to show it to the client.
