@@ -68,7 +68,7 @@ NF3) An administrative query shall take no longer than one second to complete on
 
 NF4) After a successful purchase of the item(s) from Pardiralli web store a notification of the transaction must be sent after no more than 5 minutes after the purchase.
 
-NF6) The web store shall support the following browsers: MS Edge 13, Firefox 45, Chrome 50. 
+NF6) The web store shall support the following browsers: MS Edge 13, Firefox 45, Chrome 50, Internet Explorer 9. 
 
 NF7) In case of unsupported POST and GET requests the web store must return HTTP status code 404.
 
