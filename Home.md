@@ -4,7 +4,7 @@ We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter 
 
 ### Iterations
 
-[I iteration](https://https://github.com/pardiralli-dev/pardiralli/wiki/I-iteration)
+[I iteration](https://github.com/pardiralli-dev/pardiralli/wiki/I-iteration)
 
 ### Introduction and outline
 
