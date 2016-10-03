@@ -60,7 +60,7 @@ F11) Purchase confirmation is sent to the buyer by a SMS.
 
 NF1) Pardiralli web store must be able to service 5000 buyers a day.
 
-NF2) First time administrating user must be able to find the information about the owner and buyer of an item by the item’s serial number in less than 5 minutes given that the admin has the item’s serial number and he/she is on the admin page.
+NF2) First time administrating user must be able to find the information about the owner and buyer of an item in less than 5 minutes given that the admin knows the item (a.k.a. the serial number) and he/she is on the admin page.
 
 NF3) An administrative query shall take no longer than one second to complete on 500 kb/s bandwidth.
 
