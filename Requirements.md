@@ -45,6 +45,9 @@ F9) Administrating user must see statistics about sales.
 F10) Administrating user must be able to add sold items to the database.
 * Some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.
 
+F12) Administratin user must be able to export the statistics.
+* The statistics mean the info described in the requirement F9.
+
 
 ### _General_
 
@@ -52,8 +55,7 @@ F10) After the item purchase transaction, the Pardiralli web application must re
 
 ### _Nice to have_
 
-F11) Purchase confirmation is sent to the buyer by a SMS.
-
+F11) Purchase confirmation is sent to the buyer by a SMS. This will make sure that the user receives and sees the information about their purchase.
 
 
 ## Non-functional requirements
