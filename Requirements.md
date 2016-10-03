@@ -34,8 +34,9 @@ F7) Administrating user must be able to log in.
 * After logging in, they will see a page called “Administraatori valikud” which users who have not logged in cannot see.
 * Note that user management is covered by a different project.
 
-F8) Administrating user must be able to search an item’s information on the admin page using the item’s serial number.
+F8) Administrating user must be able to search an item’s information on the admin page.
 * Item information contains the item owner’s first name, last name and phone number and the item buyer’s national identification code and email.
+* Administrating user must be able to find this, given they have an item (a serial number).
 
 F9) Administrating user must see statistics about sales.
 * Charts about how many items have been sold in n days, weeks, months where n = 1,2,3…31
