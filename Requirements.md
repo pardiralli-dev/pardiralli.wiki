@@ -18,13 +18,11 @@ F5) Regular users must be able to enter an email address where the information a
 * The email address is entered twice for verification.
 * Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
 
-
 F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
 * The item counter must show the number of items, which have been purchased so far. 
 * The donation counter must show the amount of money that has been donated so far by purchasing the items.
 
-
-F11) Regular user must be able to confirm that they have read the terms and conditions of the Duck Race and agree to it.
+F11) Regular users must be able to confirm that they have read the terms and conditions of the Duck Race and agree to it.
 * They must do this before they purchase a duck.
 * If they do not confirm this, the purchase cannot be made.
 * The terms and conditions must be visible to the user.
@@ -43,7 +41,7 @@ F9) Administrating user must see statistics about sales.
 * Charts about how many items have been sold in n days, weeks, months where n = 1,2,3…31
 * Charts about how much has been donated in n days, weeks, months where n = 1,2,3…31
 
-F10) Administrating user must be able to add info about sold items to the database.
+F10) Administrating user must be able to add sold items to the database.
 * Some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.
 
 
