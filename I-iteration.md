@@ -1,7 +1,7 @@
 #### I iteration
 Deadline: September 26th 2016
 
-Pages relating to the 1st iteration:
+Pages related to the 1st iteration:
 * [Glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glossary)
 * [Project Plan](https://github.com/pardiralli-dev/pardiralli/wiki/Project-Plan)
 * [Requirements](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements)
