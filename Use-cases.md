@@ -38,15 +38,17 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **4.** Possibility: The user presses the "+ Osta part sõbrale" ("Buy ducks for your friend") button to add another OTB. The user repeats steps number 1 and 2.
 * **5.** The user enters their email to the "E-mail" ("E-mail") text area and "Kinnita e-maili" ("Confirm your e-mail") text area.
     * If the entered e-mails are not the same, the message "E-mailid ei kattu! Sisestage uuesti." ("E-mails are not the same! Try again.") appears and the user repeats step 5 until the emails match.
-* **6.**  The user presses the "Osta" ("Buy") button and is directed to the page where they can choose between bank links (Swedbank, LHV, Nordea and SEB bank links).
-* **7.**  The user clicks on a bank link and proceeds with actions required by the bank to make the donation. 
+* **6.** The user clicks on the word "tingimusi" in the checkbox label "Olen lugenud pardirallil osalemise tingimusi ja nõustun nendega." ("I have read and agree with the terms and conditions of participating in Pardiralli"). A new tab opens with the terms and conditions of participating in Parditralli. When the user has read them and agrees to them, they tick the checkbox.
+    * Alternative: The user does not tick the checkbox. In this case, after they have pressed the "Osta" ("Buy") button, instead of being shown the bank links, they stay on the same page and are shown the message "Pardirallil osalemiseks tuleb nõustuda tarvilike tingimustega!" ("In order to participate in Pardiralli, you must read and agree with the terms and conditions!").
+* **7.**  The user presses the "Osta" ("Buy") button and is directed to the page where they can choose between bank links (Swedbank, LHV, Nordea and SEB bank links).
+* **8.**  The user clicks on a bank link and proceeds with actions required by the bank to make the donation. 
     * Alternative: The user presses the "Tagasi" ("Back") button to return to the web store’s main page to edit any previously entered information.
-* **8.**  The donation is a success and a confirmation e-mail is sent to the user’s e-mail. The confirmation e-mail contains the purchase information: the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
+* **9.**  The donation is a success and a confirmation e-mail is sent to the user’s e-mail. The confirmation e-mail contains the purchase information: the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
     * Alternative: The bank returns a negative answer and the user is notified of the failure.
 
 **Functional requirements covered:**
 
-* [F1, F2, F3, F4, F5](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#functional-requirements)
+* [F1, F2, F3, F4, F5, F11](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#functional-requirements)
 
 # Use case 2
 
