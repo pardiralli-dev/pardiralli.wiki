@@ -133,4 +133,26 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * [F10](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
 
 
+# Use case 5
+
+**Name:** Seeing the number of sold ducks
+
+**Description:**  Admin needs to be able to see the number of ducks sold within the last two days.
+
+**Primary actor:** Administrator (admin).
+
+**Mockup:** [statistic mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/a962c3528)
+
+**Preconditions:**
+* Pardiralli web store and database are operating normally.
+* The admin has logged in and is located at the admin page.
+
+**Basic flow:**
+* **1.** Admin chooses the date of ereyesterday in the field "Vali ajavahemiku algus" ("Choose the starting date").
+* **2.** Admin chooses the current date in the field "Vali ajavahemiku lõpp" ("Choose the end date").
+* **3.** After performing the click spcified in point 2, the graph for the specified time period appears. The graph shows both the number of ducks sold overall by that date (including the date itself) and the numberof ducks sold on individual days.
+
+**Functional requirements covered:**
+* [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
+
 
