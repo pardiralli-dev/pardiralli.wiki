@@ -125,7 +125,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 **Basic flow:**
 * **1.** Admin clicks on "Partide lisamine" ("Inserting ducks").
-* **2.** Admin fills all the necessary fields with the information they have.
+* **2.** Admin fills all the fields with the information they have. The fields are: "Eesnimi" ("First name"), "Perenimi" ("Last name"), "E-mail" ("E-mail"), "Telefoninumber" ("Phone number"), "Partide arv" ("No. of ducks"), "Ühe pardi hind" ("Price of one duck"). All of the fields are required.
 * **3.** Admin clicks on "Lisa" ("Insert").
 * **4.** A message appears on the screen with the status of the process. If the adding succeeded, the admin sees the message "Pardid edukalt lisatud" ("Insertion was successful"). If, for some reason, the info could not be added to the database, the message "Lisamine ei õnnestunud" ("Insertion did not succeed") appears.
 
@@ -141,7 +141,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 **Primary actor:** Administrator (admin).
 
-**Mockup:** [statistic mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/a962c3528)
+**Mockup:** [statistics mockup](https://app.moqups.com/tuules69/IcawtkLkJG/view/page/a962c3528)
 
 **Preconditions:**
 * Pardiralli web store and database are operating normally.
