@@ -23,8 +23,8 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
     * The user enters the OTB’s last name to the "Perekonnanimi" ("Last name") text area.
     * The user enters the OTB’s phone number to the "Telefoninumber" ("Phone number") text area.
 * **2.** The user enters the purchase information of the items to be purchased for the OTB.
-    * The user enters the number of items that will be purchased for the OTB in the “Partide kogus” ("Amount of ducks") text area, which has a default value of 1.
-        * Alternative: The user clicks on the increase button (marked with “+”) next to the text area to increase the number of ducks by one.
+    * The user enters the number of items that will be purchased for the OTB in the "Partide kogus*" ("Amount of ducks") text area, which has a default value of 1.
+        * Alternative: The user clicks on the increase button (marked with "+") next to the text area to increase the number of ducks by one.
             * User repeats the previous step (the user can repeat it up to the number of items in stock).
         * Alternative: The user clicks on the the decrease button (marked with "-") to decrease the number of ducks by one.
             * If the number in the text area is 1, then clicking on the decrease button will not decrease the number of ducks. 
@@ -68,7 +68,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **2.** Admin clicks on the search bar ("Otsi pardinumbrit" ("Search for a duck")) and writes the item’s serial number.
 * **3.** Admin clicks on "Otsi" ("Search").
     * Alternative: 500 ms after admin has finished typing the item’s serial ID an AJAX request will be sent to the server given that JavaScript is activated in the admin’s browser.
-    * Alternative: admin presses the “enter” key.
+    * Alternative: admin presses the "enter" key.
 * **4.** Table with owner’s first name, last name, phone number and buyer’s email address will appear in one row.
 
 **Functional requirements covered:**
@@ -90,9 +90,9 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * The admin has logged in and is located at the admin page.
 
 **Basic flow:**
-* **1.** Admin clicks on "Ekspordi andmeid".
+* **1.** Admin clicks on "Ekspordi andmeid" ("Export data").
 * **2.** A message appears in which the following choices can be made:
-    * "Vali andmed, mida eksportida" ("Choose which data you want to export"). It is of the checkbox type with the following options:
+    * "Vali andmed, mida eksportida" ("Choose which data you want to export"). It is of the checkbox type with the following options (the user can choose multiple answers):
         * "Müüdud parte" ("Sold ducks")
         * "Kogutud raha" ("Money raised")
         * "Lehe külastatavus" ("Visitors in web page")
@@ -106,7 +106,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **5.** The file is downloaded.
 
 **Functional requirements covered:**
-* [F9, F12](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
+* [F12](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
 
 
 # Use case 4
@@ -150,7 +150,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 **Basic flow:**
 * **1.** Admin chooses the date of ereyesterday in the field "Vali ajavahemiku algus" ("Choose the starting date").
 * **2.** Admin chooses the current date in the field "Vali ajavahemiku lõpp" ("Choose the end date").
-* **3.** After performing the click spcified in point 2, the graph for the specified time period appears. The graph shows both the number of ducks sold overall by that date (including the date itself) and the numberof ducks sold on individual days.
+* **3.** After performing the click specified in point 2, the graph for the specified time period appears. The graph shows both the number of ducks sold overall by that date (including the date itself) and the number of ducks sold on individual days.
 
 **Functional requirements covered:**
 * [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user)
