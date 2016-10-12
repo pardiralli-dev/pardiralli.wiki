@@ -6,8 +6,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 ### _Regular users_
 
-F1) Regular users must be able to purchase one or more items through the Pardiralli web store. 
-
+F1) Regular users must be able to purchase one or more items through the Pardiralli web store. <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s). 
