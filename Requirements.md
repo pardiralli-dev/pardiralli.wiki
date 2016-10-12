@@ -6,17 +6,18 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 ### _Regular users_
 
-F1) Regular users must be able to purchase one or more items through the Pardiralli web store.
+F1) Regular users must be able to purchase one or more items through the Pardiralli web store. [(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s).
+F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s). [(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each item.
+F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each item. [(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items.
+F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items. [(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F5) Regular users must be able to enter an email address where the information about the purchase will be sent. 
 * The email address is entered twice for verification.
 * Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
+[(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
 * The item counter must show the number of items, which have been purchased so far. 
@@ -26,7 +27,7 @@ F11) Regular users must be able to confirm that they have read the terms and con
 * They must do this before they purchase a duck.
 * If they do not confirm this, the purchase cannot be made.
 * The terms and conditions must be visible to the user.
-
+[(Use case)](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 ### _Administrating user_
 
