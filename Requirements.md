@@ -9,19 +9,18 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 F1) Regular users must be able to purchase one or more items through the Pardiralli web store. <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s). 
-
+F2) Swedbank, LHV, Nordea and SEB bank links are used for paying for the item(s). <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each item. 
+F3) Regular users must be able to pay either 5, 10, 25, 50 or 100 euros for each item. <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items. 
+F4) Regular users must be able to set an owner for each item by entering the first name, last name and the phone number of the owner to the corresponding items. <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F5) Regular users must be able to enter an email address where the information about the purchase will be sent. 
 * The email address is entered twice for verification.
-* Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.
+* Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
@@ -31,7 +30,7 @@ F6) Regular users must be able to view the item counter and the donation counter
 F11) Regular users must be able to confirm that they have read the terms and conditions of the Duck Race and agree to it.
 * They must do this before they purchase a duck.
 * If they do not confirm this, the purchase cannot be made.
-* The terms and conditions must be visible to the user.
+* The terms and conditions must be visible to the user.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 ### _Administrating user_
@@ -42,21 +41,21 @@ F7) Administrating user must be able to log in.
 
 F8) Administrating user must be able to search an item’s information on the admin page.
 * Item information contains the item owner’s first name, last name and phone number and the item buyer’s national identification code and email.
-* Administrating user must be able to find this, given they have an item (a serial number).
+* Administrating user must be able to find this, given they have an item (a serial number). <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2)
 
 F9) Administrating user must see statistics about sales.
 * Charts about how many items have been sold in n days, weeks, months where n = 1,2,3…31
-* Charts about how much has been donated in n days, weeks, months where n = 1,2,3…31
+* Charts about how much has been donated in n days, weeks, months where n = 1,2,3…31 <br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-5)
 
 F10) Administrating user must be able to add sold items to the database.
-* Some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.
+* Some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4)
 
 F12) Administratin user must be able to export the statistics.
 * The following formats must be supported: .txt.
-* The statistics mean the info described in the requirement F9.
+* The statistics mean the info described in the requirement F9.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3)
 
 
