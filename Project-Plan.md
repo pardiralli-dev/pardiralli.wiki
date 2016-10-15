@@ -51,10 +51,10 @@ Note that the time estimations are approximate.
 | Task description | Time Estimation | Assignee  |  iteration |
 | ------------- |-------------|-----| -----|
 |Set up Spring|10h|Kaspar, Priit|1|
-|Creating the input fields for the user|14h|Tuule|2|
-|Designing the UI for the user|11h|Tuule|2|
-|Designing the UI for the administrator|15h|Tuule, Mari|2|
-|Calculating statistics for the admin to see|6h|Mari|2|
+|Creating the input fields for the user|14h|Tuule|3|
+|Designing the UI for the user|11h|Tuule|3|
+|Designing the UI for the administrator|15h|Tuule, Mari|3|
+|Calculating statistics for the admin to see|6h|Mari|3|
 |Creating database schema for web store|5h|Priit, Tuule|2|
 |Creating database schema for administration management|5h|Priit, Tuule|2|
 |Map Hibernate to database|7h|Priit, Tuule, Mari|2|
@@ -62,7 +62,7 @@ Note that the time estimations are approximate.
 |Integrate GitHub with Heroku|5h|Mari, Tuule|2|
 |Forward engineer database schema into database|1h|Tuule, Mari|2|
 |Search system for the admin: they can find a certain purchase by some of the donator’s data, e.g. by item’s serial number|9h|Priit, Kaspar|2|
-|Web store user input verification|4h|Priit|2|
+|Web store user input verification|4h|Priit|3|
 |Implementing the Swedbank bank link|15h|Priit, Kaspar|3|
 |Implementing the SEB bank link|15h|Kaspar, Priit|3|
 |Implementing the LHV bank link|15h|Tuule, Mari|3|
