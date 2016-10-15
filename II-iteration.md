@@ -1,4 +1,8 @@
-## Release notes
+### II iteration
+
+Deadline: October 16th 2016
+
+### Release notes
 
 For this iteration we implemented use case [nr 2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
 CircleCI operates as the continuous integration environment for our project. 
