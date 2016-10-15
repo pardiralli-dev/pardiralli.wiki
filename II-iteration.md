@@ -4,7 +4,7 @@ Deadline: October 16th 2016
 
 ### Release notes
 
-For this iteration we implemented use case [nr 2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
+For this iteration we implemented use case [nr 2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2) (issue [nr 56](https://github.com/pardiralli-dev/pardiralli/issues/56)). 
 CircleCI operates as the continuous integration environment for our project. 
 The bash script for building and running the project can be seen on the README page.  
 
