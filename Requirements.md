@@ -58,6 +58,8 @@ F12) Administratin user must be able to export the statistics.
 * The statistics mean the info described in the requirement F9.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3)
 
+F13) Administrating user must be able to open and close the possibility to purchase items.
+
 
 ### _General_
 
