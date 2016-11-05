@@ -53,7 +53,7 @@ F10) Administrating user must be able to add sold items to the database.
 * Some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4)
 
-F12) Administratin user must be able to export the statistics.
+F12) Administrating user must be able to export the statistics.
 * The following formats must be supported: .txt.
 * The statistics mean the info described in the requirement F9.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3)
