@@ -102,7 +102,7 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
         * "Alates" ("Beginning from"). The default option is a week before the current date.
         * "Kuni" ("Until"). The default option is the current date.
     * "Formaat" ("Format"). It has one option:
-        * "Tavatekst" ("Plain text")
+        * "CSV-fail" ("CSV file")
 * **3.** Admin chooses suitable options and clicks "Ekspordi" ("Export").
 * **4.** Admin is presented with a pop-up which allows them to choose, where on their computer they wish to save the file. Admin navigates to a folder, types a name for the file and clicks "Salvesta" ("Save").
 * **5.** The file is downloaded.
