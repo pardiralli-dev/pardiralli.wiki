@@ -54,7 +54,7 @@ F10) Administrating user must be able to add sold items to the database.
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4)
 
 F12) Administrating user must be able to export the statistics.
-* The following formats must be supported: .txt.
+* The following formats must be supported: .csv.
 * The statistics mean the info described in the requirement F9.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3)
 
