@@ -81,3 +81,4 @@ Related use cases: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-
     * Integrate bank links to the rest of the system.
     * Tests that cover all of the functionality.
     * Nice-looking UI.
+    * Other minor tweaks and features and bugfixes.
