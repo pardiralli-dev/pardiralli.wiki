@@ -36,7 +36,7 @@ For this iteration we have done the following:
 ###Insertion page
 [Link](http://pardiralli.herokuapp.com/insert)
 
-On the insertion page the admin can enter bought items' information into the database by entering the item's (or items', if the buyer bought several items) owner's first name, last name, phone number, the number of bought items, the donation amount (in euros) for one item and the buyer's email address.
+On the insertion page the admin can enter bought items' information into the database by entering the item's (or items', if the buyer bought several items at once for the owner) owner's first name, last name, phone number, the number of bought items, the donation amount (in euros) for one item and the buyer's email address.
 
 Related use case: [nr 4](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4). 
 
