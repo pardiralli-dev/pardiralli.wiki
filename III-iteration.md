@@ -13,12 +13,12 @@ Related use cases, that have been implemented: nr [2](https://github.com/pardira
 For this iteration we have done the following:
 * Added AJAX support: if JavaScript is present then the results querying will be done with AJAX. That is, the results will be updated dynamically when the user scrolls down.
 
-#####Tests
+**Tests**
 * AJAX forkflow is tested with Selenium tests.
 * Tests that check, if all important HTML id's are present, are done with Spring's built-in tools.
 * Tests for database methods are in place.
 
-#####Known bugs:
+**Known bugs**
 1. AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
 2. Tests that use Chrome on CircleCI will fail if there are problems with test database.
 
@@ -28,10 +28,10 @@ For this iteration we have done the following:
 * Form is being checked.
 * Implemented logic for inserting items into the database.
 
-#####Tests
+**Tests**
 * Check that HTML id's are present.
 
-#####Known bugs
+**Known bugs**
 1. Logic is not yet fully implemented -- serial numbers are not yet generated for the inserted items.
 
 ####Statistics page
