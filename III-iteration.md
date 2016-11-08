@@ -71,4 +71,4 @@ The following functionality for the settings page has been implemented:
 ##Other notes
 We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
 
-We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb)
+We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb).
