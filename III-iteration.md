@@ -65,7 +65,8 @@ For this iteration we have done the following:
 * Added the functionality which enables the user to export said statistics given a certain time period in a CSV file and download this file.
 
 **Tests**
-* 
+* Default graph displaying and the method for getting default dates are tested.
+* There are currently no tests for exporting the statistics as a CSV file.
 
 **Known bugs**
 * When a user exports statistics in a file, it is not checked whether the file is empty and is downloaded regardless. The file will be empty if the user has not chosen any kinds of statistics they wish to download.
@@ -75,6 +76,7 @@ For this iteration we have done the following:
 
 ###Main page
 [Link](http://pardiralli.herokuapp.com)
+
 
 
 Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). For this iteration we have:
