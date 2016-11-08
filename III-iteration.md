@@ -38,7 +38,7 @@ Related use case: [nr 4](https://github.com/pardiralli-dev/pardiralli/wiki/Use-c
 ###Statistics page
 [Link](http://pardiralli.herokuapp.com/statistics)
 
-Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3). For this iteration we have done the following:
+Related use cases, that have been implemented: [nr 3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3), [nr 5](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-5). For this iteration we have done the following:
 * Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
 * Added Google Analytics tracker code to the web store's main page to monitor the amount of visits in a certain time period. The user can access this information by using a specially created Google account, the details for which are visible at the statistics page.
 * Added the functionality which enables the user to export statistics in a CSV file and download this file.
