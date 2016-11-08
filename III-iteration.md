@@ -1,4 +1,3 @@
-#III iteration
 Deadline: November 9th 2016
 
 ##Release notes
@@ -8,6 +7,7 @@ Detailed requirements can be seen on the [requirements page](https://github.com/
 
 ###Search page
 [Link](http://pardiralli.herokuapp.com/search)
+
 Related use cases, that have been implemented: nr [2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
 For this iteration we have done the following:
 * Added AJAX support: if JavaScript is present then the results querying will be done with AJAX. That is, the results will be updated dynamically when the user scrolls down.
@@ -23,6 +23,7 @@ For this iteration we have done the following:
 
 ###Insertion page
 [Link](http://pardiralli.herokuapp.com/insert)
+
 For this iteration we have done the following:
 * Created HTML to insert items into the database.
 * Form is being checked.
@@ -36,6 +37,7 @@ For this iteration we have done the following:
 
 ###Statistics page
 [Link](http://pardiralli.herokuapp.com/statistics)
+
 Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3).
 For this iteration we have done the following:
 * Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
@@ -48,6 +50,7 @@ For this iteration we have done the following:
 
 ###Main page
 [Link](http://pardiralli.herokuapp.com)
+
 Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1).
 For this iteration we have:
 * Implemented the main web store page where a user can insert their information.
@@ -63,6 +66,7 @@ For this iteration we have:
 
 ###Settings page
 [Link](http://pardiralli.herokuapp.com/settings)
+
 The following functionality for the settings page has been implemented:
 * The admin can close a race. After they have pressed "Sulge" button, the webstore on the main page is not visible any more. After opening a new race, the webstore is visible again.
 
