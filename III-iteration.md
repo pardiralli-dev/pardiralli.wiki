@@ -1,5 +1,5 @@
 ### III iteration
-Deadline: November 7th 2016
+Deadline: November 9th 2016
 
 ### Release notes
 We have implemented all core use cases, details are specified below. There are automated tests that verify the application's core functionality and cover use cases number ... 
@@ -33,8 +33,25 @@ For this iteration we have done the following:
 * Logic is not yet fully implemented -- serial numbers are not yet generated for the inserted items.
 
 ####Statistics page
+Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3).
 For this iteration we have done the following:
 * Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
-* Added Google Analytics tracker code to the web store's main page to monitor the amount of visits in a certain time period. The user can access this information by ...
+* Added Google Analytics tracker code to the web store's main page to monitor the amount of visits in a certain time period. The user can access this information by using a specially created Google account, the details for which are visible at the statistics page.
+* Added the functionality which enables the user to export statistics in a CSV file and download this file.
+
+**Known bugs**
+* When a user exports statistics in a file, it is not checked whether the file is empty and is downloaded regardless. The file will be empty if the user has not chosen any kinds of statistics they wish to download.
+
+
+####Main page
+Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1).
+For this iteration we have:
+* Implemented the main web store page where a user can insert their information.
+* User's input is verified and they are not allowed to proceed before they enter valid information.
+* After clicking "Osta" on the main page, they will be directed to a page where they are shown the info they just inserted and can choose a bank link to pay with.
+* The main page also shows the counters: the number of ducks that have been bought and the amount of money that has been donated alltogether.
+
+**Known bugs**
+* The functionality ([F4](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), [use case 1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)) which allows the user to insert other people whose name the ducks will be assigned to is missing.
 
 We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
