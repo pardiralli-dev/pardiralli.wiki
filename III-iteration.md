@@ -1,12 +1,12 @@
-### III iteration
+#III iteration
 Deadline: November 9th 2016
 
-### Release notes
+##Release notes
 We have implemented all core use cases, details are specified below. There are automated tests that verify the application's core functionality and cover use cases number ... 
 We use CircleCI as out continuous integration environment, which has been running throughout the iteration. 
 Detailed requirements can be seen on the [requirements page](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements).
 
-####Search page
+###Search page
 Related use cases, that have been implemented: nr [2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
 For this iteration we have done the following:
 * Added AJAX support: if JavaScript is present then the results querying will be done with AJAX. That is, the results will be updated dynamically when the user scrolls down.
@@ -20,7 +20,7 @@ For this iteration we have done the following:
 * AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
 * Tests that use Chrome on CircleCI will fail if there are problems with test database.
 
-####Insertion page
+###Insertion page
 For this iteration we have done the following:
 * Created HTML to insert items into the database.
 * Form is being checked.
@@ -32,7 +32,7 @@ For this iteration we have done the following:
 **Known bugs**
 * Logic is not yet fully implemented -- serial numbers are not yet generated for the inserted items.
 
-####Statistics page
+###Statistics page
 Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3).
 For this iteration we have done the following:
 * Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
@@ -43,7 +43,7 @@ For this iteration we have done the following:
 * When a user exports statistics in a file, it is not checked whether the file is empty and is downloaded regardless. The file will be empty if the user has not chosen any kinds of statistics they wish to download.
 
 
-####Main page
+###Main page
 Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1).
 For this iteration we have:
 * Implemented the main web store page where a user can insert their information.
@@ -54,4 +54,10 @@ For this iteration we have:
 **Known bugs**
 * The functionality ([F4](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), [use case 1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)) which allows the user to insert other people whose name the ducks will be assigned to is missing.
 
+**Tests**
+* Basic HTML tests have been implemented for the main page.
+
+##Other noter
 We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
+
+We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb)
