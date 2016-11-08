@@ -16,7 +16,7 @@ For this iteration we have done the following:
 * Tests that check, if all important HTML id's are present, are done with Spring's built-in tools.
 * Tests for database methods are in place.
 
-**Known bugs**< /b>
+**Known bugs**</b>
 1. AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
 2. Tests that use Chrome on CircleCI will fail if there are problems with test database.
 
