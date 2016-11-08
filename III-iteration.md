@@ -9,25 +9,37 @@ The task descriptions and assignments for the final iteration can be seen in the
 ###Search page
 [Link](http://pardiralli.herokuapp.com/search)
 
-Related use cases, that have been implemented: nr [2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
+On the search page the admin can do 2 types of queries:
+1. They can search an item's (a bought duck's) owner by the ID (serial number) of the item.
+2. They can form a complex query to search for items and their information by entering the owner's first name, last name, phone number and the buyer's email.
+**Note.** When the admin presses the 'Otsi!' button without entering any information, all of the items bought during the race, which start date is marked in the 'Alguskuupäev' field, will be displayed. 
+When the admin enters partial information (some fields are left empty or the information is entered partially), items with similar data to the admin's input are displayed.
+
+Example race for testing is 08-11-2016.
+
+Related use cases, that have been implemented: nr [2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2).
+
 For this iteration we have done the following:
-* Added AJAX support: if JavaScript is present then the results querying will be done with AJAX. That is, the results will be updated dynamically when the user scrolls down.
+* Added AJAX support: if JavaScript is present then the querying will be done with AJAX. That is, the results will be updated dynamically when the user scrolls down.
 
 **Tests**
-* AJAX forkflow is tested with Selenium tests.
-* Tests that check, if all important HTML id's are present, are done with Spring's built-in tools.
+* AJAX workflow is tested with Selenium tests.
+* Tests that check if all important HTML ID's are present, are done with Spring's built-in tools.
 * Tests for database methods are in place.
 
 **Known bugs**
-* AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
-* Tests that use Chrome on CircleCI will fail if there are problems with test database.
+* AJAX testing creates duplicates in the results table. We have not managed to correct it manually and are not sure about the magnitude of the problem.
 
 ###Insertion page
 [Link](http://pardiralli.herokuapp.com/insert)
 
-Related use case: [nr 4](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4). For this iteration we have done the following:
+On the insertion page the admin can enter bought items' information into the database by entering the item's (or items', if the buyer bought several items) owner's first name, last name, phone number, the number of bought items, the donation amount for one item and the buyer's email address.
+
+Related use case: [nr 4](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4). 
+
+For this iteration we have done the following:
 * Created HTML to insert items into the database.
-* Form is being checked.
+* The form's input is being validated by Javax validation constraints. 
 * Implemented logic for inserting items into the database.
 
 **Tests**
