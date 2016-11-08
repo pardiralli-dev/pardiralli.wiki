@@ -16,9 +16,9 @@ For this iteration we have done the following:
 * Tests that check, if all important HTML id's are present, are done with Spring's built-in tools.
 * Tests for database methods are in place.
 
-**Known bugs**</b></b>
-1. AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
-2. Tests that use Chrome on CircleCI will fail if there are problems with test database.
+**Known bugs**
+* AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
+* Tests that use Chrome on CircleCI will fail if there are problems with test database.
 
 ####Insertion page
 For this iteration we have done the following:
@@ -30,10 +30,11 @@ For this iteration we have done the following:
 * Check that HTML id's are present.
 
 **Known bugs**
-1. Logic is not yet fully implemented -- serial numbers are not yet generated for the inserted items.
+* Logic is not yet fully implemented -- serial numbers are not yet generated for the inserted items.
 
 ####Statistics page
 For this iteration we have done the following:
-* Created HTML to 
+* Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
+* Added Google Analytics tracker code to the web store's main page to monitor the amount of visits in a certain time period. The user can access this information by ...
 
 We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
