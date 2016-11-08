@@ -6,8 +6,6 @@ We have implemented all core use cases, details are specified below. There are a
 We use CircleCI as out continuous integration environment, which has been running throughout the iteration. 
 Detailed requirements can be seen on the [requirements page](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements).
 
-All in all, we have covered use cases number [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1) and [5](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-5).
-
 ####Search page
 Related use cases, that have been implemented: nr [2](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-2). 
 For this iteration we have done the following:
@@ -18,7 +16,7 @@ For this iteration we have done the following:
 * Tests that check, if all important HTML id's are present, are done with Spring's built-in tools.
 * Tests for database methods are in place.
 
-**Known bugs**
+**Known bugs**< /b>
 1. AJAX testing creates duplicates in the results table. We have not managed to redo it manually and are not sure about the magnitude of the problem.
 2. Tests that use Chrome on CircleCI will fail if there are problems with test database.
 
