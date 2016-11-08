@@ -77,30 +77,38 @@ For this iteration we have done the following:
 ###Main page
 [Link](http://pardiralli.herokuapp.com)
 
+On the main page, a regular user can enter the necessary purchase information and proceed to buy the items by clicking the 'Osta' button. 
 
+Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). 
 
-Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). For this iteration we have:
-* Implemented the main web store page where a user can insert their information.
-* User's input is verified and they are not allowed to proceed before they enter valid information.
-* After clicking "Osta" on the main page, they will be directed to a page where they are shown the info they just inserted and can choose a bank link to pay with.
-* The main page also shows the counters: the number of ducks that have been bought and the amount of money that has been donated alltogether.
+For this iteration we have:
+* Implemented the main web store page where a user can insert their purchase information.
+* User's input is verified and they are not allowed to proceed before they have entered valid information.
+* After clicking the "Osta" button on the main page, they will be directed to an intermediary page where they are shown the purchase information they just inserted and can choose a bank link to pay with.
+* The main page also shows the counters: the number of ducks that have been bought and the amount of money that has been donated alltogether during the current race.
+
+**Tests**
+* Basic HTML tests have been implemented for the main page.
 
 **Known bugs**
 * The functionality ([F4](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), [use case 1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)) which allows the user to insert other people whose name the ducks will be assigned to is missing.
 * Actual paying is not working right now as although the bank links have been implemented (see below), they have not yet been integrated into the main branch.
 
-**Tests**
-* Basic HTML tests have been implemented for the main page.
-
 ###Settings page
 [Link](http://pardiralli.herokuapp.com/settings)
 
+On the settings page the admin can close the ongoing race and thus disable buying in the webstore.
+
 The following functionality for the settings page has been implemented:
-* The admin can close a race. After they have pressed "Sulge" button, the webstore on the main page is not visible any more. After opening a new race, the webstore is visible again.
+* The admin can close a race. After they have pressed 'Sulge' button, the webstore on the main page is not visible anymore. After opening a new race on the settings page (by pressing the 'Ava' button), the webstore is visible again.
 
 ###Bank links
+
 Related use cases: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). 
-* Banklinks are not integrated since we're waiting for permission from the client to conduct test payments to their account. One bank allows payments to other accounts as well (which is actually very bad and insecure), we used this to test our prototype and distribute wealth amongst ourselves. This testing proved that it works as expected. All code regarding banklinks can be found on the 'banklink' branch. What remains to be done: proper (and secure) bank response handling including bank certificate validation, integration into the donation process and integration testing.
+
+Banklinks are not integrated since we're waiting for permission from the client to conduct test payments to their account. One bank allows payments to other accounts as well (which is actually very bad and insecure), we used this to test our prototype and distribute wealth amongst ourselves. This testing proved that it works as expected. All code regarding banklinks can be found on the ['banklink' branch](https://github.com/pardiralli-dev/pardiralli/tree/banklink). 
+
+What remains to be done: proper (and secure) bank response handling including bank certificate validation, integration into the donation process and integration testing.
 
 ##Other notes
 * We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
