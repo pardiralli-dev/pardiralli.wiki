@@ -24,7 +24,7 @@ For this iteration we have done the following:
 ###Insertion page
 [Link](http://pardiralli.herokuapp.com/insert)
 
-For this iteration we have done the following:
+Related use case: [nr 4](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-4). For this iteration we have done the following:
 * Created HTML to insert items into the database.
 * Form is being checked.
 * Implemented logic for inserting items into the database.
@@ -38,8 +38,7 @@ For this iteration we have done the following:
 ###Statistics page
 [Link](http://pardiralli.herokuapp.com/statistics)
 
-Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3).
-For this iteration we have done the following:
+Related use cases, that have been implemented: nr [3](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-3). For this iteration we have done the following:
 * Calculating statistics (number of bought ducks and amount of donations) given a time period and displaying the information on a graph.
 * Added Google Analytics tracker code to the web store's main page to monitor the amount of visits in a certain time period. The user can access this information by using a specially created Google account, the details for which are visible at the statistics page.
 * Added the functionality which enables the user to export statistics in a CSV file and download this file.
@@ -51,8 +50,7 @@ For this iteration we have done the following:
 ###Main page
 [Link](http://pardiralli.herokuapp.com)
 
-Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1).
-For this iteration we have:
+Related use cases that have been implemented: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). For this iteration we have:
 * Implemented the main web store page where a user can insert their information.
 * User's input is verified and they are not allowed to proceed before they enter valid information.
 * After clicking "Osta" on the main page, they will be directed to a page where they are shown the info they just inserted and can choose a bank link to pay with.
