@@ -79,9 +79,9 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 
 # Use case 3
 
-**Name:** Downloading a text file with the total number of sold items in the last two days
+**Name:** Downloading a CSV file with the total number of sold items in the last two days
 
-**Description:**  Admin needs to find out how many items have been sold in the last two days and download this info in a text file.
+**Description:**  Admin needs to find out how many items have been sold in the last two days and download this info in a CSV file.
 
 **Primary actor:** Administrator (admin).
 
