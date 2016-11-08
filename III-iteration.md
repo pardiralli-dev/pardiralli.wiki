@@ -58,6 +58,7 @@ Related use cases that have been implemented: nr [1](https://github.com/pardiral
 
 **Known bugs**
 * The functionality ([F4](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), [use case 1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)) which allows the user to insert other people whose name the ducks will be assigned to is missing.
+* Actual paying is not working right now as although the bank links have been implemented (see below), they have not yet been integrated into the main branch.
 
 **Tests**
 * Basic HTML tests have been implemented for the main page.
@@ -68,7 +69,11 @@ Related use cases that have been implemented: nr [1](https://github.com/pardiral
 The following functionality for the settings page has been implemented:
 * The admin can close a race. After they have pressed "Sulge" button, the webstore on the main page is not visible any more. After opening a new race, the webstore is visible again.
 
+###Bank links
+Related use cases: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1). 
+* Banklinks are not integrated since we're waiting for permission from the client to conduct test payments to their account. One bank allows payments to other accounts as well (which is actually very bad and insecure), we used this to test our prototype and distribute wealth amongst ourselves. This testing proved that it works as expected. All code regarding banklinks can be found on the 'banklink' branch. What remains to be done: proper (and secure) bank response handling including bank certificate validation, integration into the donation process and integration testing.
+
 ##Other notes
 We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
 
-We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb).
+We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb) for the peer reviews.
