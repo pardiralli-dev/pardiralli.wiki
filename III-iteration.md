@@ -6,6 +6,8 @@ We use CircleCI as our continuous integration environment, which has been runnin
 All of the requirements can be seen on the [requirements page](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), detailed requirements as use cases can be seen on the [use cases page](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases).
 The task descriptions and assignments for the final iteration can be seen in the [scope table](https://github.com/pardiralli-dev/pardiralli/wiki/Project-Plan#scope).
 
+**Important note.** Selenium automated tests are passing and failing in mysterious ways (for example they will pass locally but fail with CircleCI). One of the SearchController tests is being ignored (because CircleCI...) but is covered by another test.
+
 ###Search page
 [Link](http://pardiralli.herokuapp.com/search)
 
