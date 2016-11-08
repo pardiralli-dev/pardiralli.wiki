@@ -74,6 +74,10 @@ Related use cases: nr [1](https://github.com/pardiralli-dev/pardiralli/wiki/Use-
 * Banklinks are not integrated since we're waiting for permission from the client to conduct test payments to their account. One bank allows payments to other accounts as well (which is actually very bad and insecure), we used this to test our prototype and distribute wealth amongst ourselves. This testing proved that it works as expected. All code regarding banklinks can be found on the 'banklink' branch. What remains to be done: proper (and secure) bank response handling including bank certificate validation, integration into the donation process and integration testing.
 
 ##Other notes
-We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
-
-We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb) for the peer reviews.
+* We have discussed matters of the project with the client via Skype but no meetings have been held during this iteration.
+* We have chosen to review the [ConsultationWeb application](https://github.com/JaanJanno/ConsultationWeb) for the peer reviews.
+* What we still have to do:
+    * E-mail confirmation to user after they have bought a duck.
+    * Integrate bank links to the rest of the system.
+    * Tests that cover all of the functionality.
+    * Nice-looking UI.
