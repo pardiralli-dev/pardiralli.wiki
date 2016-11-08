@@ -1,7 +1,7 @@
 Deadline: November 9th 2016
 
 ##Release notes
-We have implemented all core use cases, details are specified below. There are automated tests that verify the application's core functionality and cover use cases number ... 
+We have implemented all core use cases, details are specified below. There are automated tests that verify the application's core functionality and cover use cases number 1 partially, number 5 partially, number 2, number 4 partially. 
 We use CircleCI as out continuous integration environment, which has been running throughout the iteration. 
 Detailed requirements can be seen on the [requirements page](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements).
 
