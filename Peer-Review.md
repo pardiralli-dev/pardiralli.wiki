@@ -68,6 +68,7 @@ Note: we conducted acceptance tests in Heroku whereas the previous overview was 
 _(type=Internal Server Error, status=500). could not execute statement; SQL [n/a]; nested exception is org.hibernate.exception.DataException: could not execute statement_
 * An administrator can set a meeting in the past (on the page /setmeetings)
 * There is a visual design issue - note the form field labels overlapping with the fields themselves:
+
 ![Image link](https://s13.postimg.org/np5v6kox3/webconsult.png)
 * When trying to click on My Profile or My Calendar (from the menu that appears after logging in and hovering your mouse on the admin’s profile picture on the upper right corner), nothing happens.
 * When trying to log in with an incorrect username and password, the system does not display a error message.
