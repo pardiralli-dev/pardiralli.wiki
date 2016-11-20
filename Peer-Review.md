@@ -6,30 +6,30 @@ We conducted a peer review on the ConsultationWeb ([GitHub link](https://github.
 
 
 # Code review
-## Design issues
+### Design issues
 * Although in general, the MVC project structure is neatly followed, one anomaly can be found: the duplication of folders called domain and repository. There are two of those each; one set of those can be found within the ee.avok.consultation folder and the other one within ee.avok.consultation.auth folder.
 * Heroku environmental variables should not be located within a separate file (HerokuConfiguration) as they currently are, but should instead be defined within the application.properties file
 
 
-## Antipatterns
+### Antipatterns
 * There are antipatterns, due to which in some of the controllers (e.g. the method SubmitStudentFeedBackForm in the FeedbackController.java file) authentication is checked remotely - this allows people who are not actually authenticated to get unauthorized access.
 
 
-## Useless or ineffeicient code
+### Useless code
 
 * Useless code: the CSS file style.css contains definitions of a wide range of colours which appear to never be used anywhere in the project.
 * The 6500 lines of CSS code in the style.css file might be difficult and pointless to handle and maintain. Furthermore, if this style is only meant for the “Mimin admin page” (as specified in the comment at the beginning of the CSS file - even though we could not find a file with such a name from your repository), it should not be named as style.css, which indicates a wider sphere of influence. 
 * Inline scripts are used - this is bad practice.
 
 
-## Security problems
+### Security problems
 * The password in the Account.java file is held as a plain String with no security. We recommend using at the very least the @Password annotation of Java Spring.
 * Another big problem is manual session handling. It should never be necessary - Spring has built-in methods to handle sessions. Building session handling manually means that security flaws may easily be introduced. Currently random Strings are generated for session keys, which could easily be done with Spring’s own methods, which have been tested and are known to work securely. 
 * Local passwords and usernames are held as plain Strings in the application-postgres.properties and application-tests.properties files. While this is not much of a security risk as these are local variables, hardcoding database’s credentials within configuration files in not good coding style.
 * There are some comments present at HTML files - this can be useful information to an attacker. For example, they can see that Thymeleaf is used.
 
 
-## Other issues
+### Other issues
 * The code is barely commented - this can become an issue with maintenance.
 * Without knowing any of the actual usernames and passwords, we were able to log into the system with our first guess (username: admin and password: admin). While we realize this is O.K. during the building process, since the application is technically live right now, too, this username-password pair should be changed or deleted.
 * Estonian and English are used interchangeably within the application. The application should be fully in one language or the other. Being “primarily” in one language - as specified in the non-functional requirement no. 1 - is not good style. We recommend settling in on one language: the application should probably be in Estonian and the code might be in English, for example.
@@ -53,7 +53,7 @@ We conducted a peer review on the ConsultationWeb ([GitHub link](https://github.
 
 Note: we conducted acceptance tests in Heroku whereas the previous overview was done based on the repository’s master branch locally and without a database.
 
-## Problems regarding functional requirements
+### Problems regarding functional requirements
 * Functional requirement no. 1.6 is not covered.
     * On the request page, some form fields show help text on hover, but some do not (the following fields do not: degree, department, language). There isn’t an actual tooltip either, help text is only displayed on hover. Furthermore, some fields display two distinct help texts on hover: one styled with a black background displaying one type of info, other with the usual format which appears when a cursor hovers over an element. Multiple help texts such as these are not in taste.
 * Requirement 2.2 is not covered either: we successfully uploaded a 6 GB file.
@@ -62,12 +62,13 @@ Note: we conducted acceptance tests in Heroku whereas the previous overview was 
 * Exporting statistics to a CSV file does not work as specified in requirement 21.
 
 
-## Bugs not related to a specific requirement
+### Bugs not related to a specific requirement
 * The authentication system does not fully work yet: when one logs in and creates a new request, then, after submitting it, they are logged out of the system automatically, as though they never had logged in. After pressing Submit, we recommend conducting a test to see whether the current user of the session is logged in or not.
 * After trying to insert consultant feedback  at the page _/requests/2/consultantfeedback_, a popup was displayed that thanked us for our report, but then a whitelabel error message apeared displaying error 500:
 _(type=Internal Server Error, status=500). could not execute statement; SQL [n/a]; nested exception is org.hibernate.exception.DataException: could not execute statement_
 * An administrator can set a meeting in the past (on the page /setmeetings)
-* There is a visual design issue - note the form field labels overlapping with the fields themselves: ![Image link](https://s13.postimg.org/np5v6kox3/webconsult.png)
+* There is a visual design issue - note the form field labels overlapping with the fields themselves:
+![Image link](https://s13.postimg.org/np5v6kox3/webconsult.png)
 * When trying to click on My Profile or My Calendar (from the menu that appears after logging in and hovering your mouse on the admin’s profile picture on the upper right corner), nothing happens.
 * When trying to log in with an incorrect username and password, the system does not display a error message.
 * Error handling concerning illegal URLs is missing: when trying to display a subpage, which does not exist, a generic whitelabel error message is displayed. A custom error.html file should be made.
