@@ -10,6 +10,8 @@ We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter 
 
 [III iteration](https://github.com/pardiralli-dev/pardiralli/wiki/III-iteration)
 
+[Peer review](https://github.com/pardiralli-dev/pardiralli/wiki/Peer-review)
+
 ### Introduction and outline
 
 As part of the course “Software project” we - Tuule, Mari, Kaspar and Priit - are building a new payment system for the Pardiralli (Duck Race) event organised by Eesti Vähihaigete Laste Vanemate Liit (The Union for Parents of Children with Cancer in Estonia, henceforth EVLVL).
