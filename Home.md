@@ -10,7 +10,9 @@ We are Mari, Priit, Kaspar and Tuule and we want to present you with a brighter 
 
 [III iteration](https://github.com/pardiralli-dev/pardiralli/wiki/III-iteration)
 
-[Peer review](https://github.com/pardiralli-dev/pardiralli/wiki/Peer-review)
+[Peer review](https://github.com/pardiralli-dev/pardiralli/wiki/Peer-review) that we made.
+
+[Peer review](https://github.com/leelokas/vacation_tracker/wiki/Peer-review) that was made for our app.
 
 ### Introduction and outline
 
