@@ -19,7 +19,7 @@ A regular user can add new owners by clicking the "Lisa omanik" button in the ri
 For testing purposes the current username is **part** and the password **donald**. 
 **Note.** Currently the login and logout buttons in the top right corner of the pages are not working, authentication is done when the user goes to an admin page. 
 
-###The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).**
+###The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).
 
 When the admin tries to enter a race when another race is currently opened, an error message is displayed and entering is prohibited. Information about the current race is also shown on the page. When clicking on the name of the race, a chart similar to the one on the ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics) is displayed. The additional information about the race is under "Täpsustus". The race can be closed by clicking on the "Sulge" button. By closing the race, the web store is also closed. 
 
