@@ -25,7 +25,7 @@ _Administrating user must be able to search an item’s information on the admin
 
 As we can see from the image below, the administrating user is indeed able to seach for an item's information. Upon inserting the serial number "1", the following info is provided: item owner’s first name, last name and phone number and item buyer's email.
 
-![Image 4](http://imgur.com/a/srBAC)
+![Image 4](https://i.imgsafe.org/43eb61ecb6.png)
 
 ### F9
 
@@ -33,4 +33,4 @@ _Administrating user must see statistics about sales: charts about how many item
 
 Looking at the image below we can see that on the statistics page there are graphs holding that precise information. The user is able to choose the start and end date for these statistics; for example, after choosing the start date November 1st 2016 and end date December 4th 2016, the following graph is generated:
 
-![Image 5](http://pasteboard.co/5NANn5boN.png)
+![Image 5](https://i.imgsafe.org/43ec9c7445.png)
