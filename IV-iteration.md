@@ -6,18 +6,18 @@ We have covered all core functional and non-functional requirements, with the ex
 
 In addition to the previous iteration, we have done the following.
 
-1. Banklinks are implemented and the [web store page ](http://pardiralli-heroku.herokuapp.com/) is in place.
+**Banklinks are implemented and the [web store page ](http://pardiralli-heroku.herokuapp.com/) is in place.**
 
 The 
 
-2. The web application style has been changed for all pages.
+**The web application style has been changed for all pages.**
 
-3. All administrating user pages ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics), [search page](http://pardiralli-heroku.herokuapp.com/search), [settings page](http://pardiralli-heroku.herokuapp.com/settings) and [insertion page](http://pardiralli-heroku.herokuapp.com/insert)) require authentication.
+**All administrating user pages ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics), [search page](http://pardiralli-heroku.herokuapp.com/search), [settings page](http://pardiralli-heroku.herokuapp.com/settings) and [insertion page](http://pardiralli-heroku.herokuapp.com/insert)) require authentication.**
 
 For testing purposes the current username is **part** and the password **donald**. 
 **Note.** Currently the login and logout buttons in the top right corner of the pages are not working, authentication is done when the user goes to an admin page. 
 
-4. The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).
+**The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).**
 
 When the admin tries to enter a race when another race is currently opened, an error message is displayed and entering is prohibited. Information about the current race is also shown on the page. When clicking on the name of the race, a chart similar to the one on the ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics) is displayed. The additional information about the race is under "Täpsustus". 
 
