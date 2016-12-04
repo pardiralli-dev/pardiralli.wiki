@@ -10,6 +10,7 @@ User 1 quickly understood the process and entered the owner's first name, last n
 Overall, this process took 53 seconds. 
 
 **User 2 (age 52)**
+
 User 2 was confused at first but after a few seconds understood the process and entered the required information for the duck owner, which took them about 20 seconds. They lingered on the price field but decided for 5 euros and then double-checked the entered information, which about 15 seconds. After a pause User 2 scrolled down and entered their email and clicked on the "Anneta" button.
 This process took altogether 63 seconds.
 
