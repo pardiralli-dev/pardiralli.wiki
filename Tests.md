@@ -33,4 +33,4 @@ _Administrating user must see statistics about sales: charts about how many item
 
 Looking at the image below we can see that on the statistics page there are graphs holding that precise information. The user is able to choose the start and end date for these statistics; for example, after choosing the start date November 1st 2016 and end date December 4th 2016, the following graph is generated:
 
-!(Image 4)[http://pasteboard.co/5NANn5boN.png]
+![Image 5](http://pasteboard.co/5NANn5boN.png)
