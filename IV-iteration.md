@@ -2,7 +2,7 @@ Deadline: December 5th 2016
 
 # Release notes
 We have covered all core functional and non-functional requirements, with the exception of [F5](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), details are specified below.  
-** Important note.** Currently the working application is on [this](http://pardiralli-heroku.herokuapp.com/) domain and all functionality should be tested here as the previous domain does not have the private keys necessary for the buying process to work.
+**Important note.** Currently the working application is on [this](http://pardiralli-heroku.herokuapp.com/) domain and all functionality should be tested here as the previous domain does not have the private keys necessary for the buying process to work.
 
 In addition to the previous iteration, we have done the following.
 
