@@ -1,3 +1,5 @@
+We were reviewed by the Vacation Tracking application team. Their review can be found here: [link](https://github.com/leelokas/vacation_tracker/wiki/Peer-review).
+
 Note: Comments made by the other team are in italic, our responsees are in normal text.
 
 ## Comments
