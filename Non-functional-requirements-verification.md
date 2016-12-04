@@ -1,6 +1,6 @@
 ### NF8: It should take less than a minute for first-time users to enter the required information to buy one item and click on the bank link.
 
-Here are the descripitons for the usability tests that were conducted with 5 users. All of the users started on the web store page. 
+Here are the descripitons for the usability tests that were conducted with 4 users. All of the users started on the web store page. 
 
 **User 1 (age 16)**
 
