@@ -22,10 +22,6 @@ F5) Regular users must be able to enter an email address where the information a
 * Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
-F6) Regular users must be able to view the item counter and the donation counter on the main page of the web store.
-* The item counter must show the number of items, which have been purchased so far. 
-* The donation counter must show the amount of money that has been donated so far by purchasing the items.
-
 F11) Regular users must be able to confirm that they have read the terms and conditions of the Duck Race and agree to it.
 * They must do this before they purchase a duck.
 * If they do not confirm this, the purchase cannot be made.
@@ -62,7 +58,7 @@ F13) Administrating user must be able to open and close the possibility to purch
 
 ### _Nice to have_
 
-F11) Purchase confirmation is sent to the buyer by a SMS. This will make sure that the user receives and sees the information about their purchase.
+F14) Purchase confirmation is sent to the buyer by a SMS. This will make sure that the user receives and sees the information about their purchase.
 
 
 ## Non-functional requirements
