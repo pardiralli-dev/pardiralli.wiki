@@ -15,6 +15,22 @@ As can be seen from the following two images, the administrating user is, indeed
 
 _After logging in, they will see a page called “Administraatori valikud” which users who have not logged in cannot see._
 
-Currently, the administrating user instead sees the main page. However, they see the choices in the menu marked with red on the following image.
+Currently, the administrating user instead sees the main page. However, they see the choices in the menu marked with red on the following image. If on ehas not logged in, they will still see the menu; however, upon clicking on one of the menu tiems, they will be prompted to log in (see image above).
 
 ![Image 3](https://i.imgsafe.org/43a81eca03.png)
+
+### F8 
+
+_Administrating user must be able to search an item’s information on the admin page. Item information contains the item owner’s first name, last name and phone number and the item buyer’s  email. Administrating user must be able to find this, given they have an item (a serial number)._
+
+As we can see from the image below, the administrating user is indeed able to seach for an item's information. Upon inserting the serial number "1", the following info is provided: item owner’s first name, last name and phone number and item buyer's email.
+
+![Image 4](http://pasteboard.co/5NuBV7ztC.png)
+
+### F9
+
+_Administrating user must see statistics about sales: charts about how many items have been sold in n days, weeks, months where n = 1,2,3…31; charts about how much has been donated in n days, weeks, months where n = 1,2,3…31._
+
+Looking at the image below we can see that on the statistics page there are graphs holding that precise information. The user is able to choose the start and end date for these statistics; for example, after choosing the start date November 1st 2016 and end date December 4th 2016, the following graph is generated:
+
+!(Image 4)[http://pasteboard.co/5NANn5boN.png]
