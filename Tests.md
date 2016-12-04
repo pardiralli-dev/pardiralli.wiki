@@ -43,5 +43,28 @@ This the administrating user is able to do at the insertion page. After insertin
 
 ![Image 6](https://i.imgsafe.org/4423a0887b.png)
 
-the administrator sees the following success message: 
-![Image 7](https://i.imgsafe.org/4423a0887a.png)
+and then going to the search page and searching for said item, the search is successful:
+
+![Image 7](https://i.imgsafe.org/44321d07d3.png)
+
+### F12
+
+_Administrating user must be able to export the statistics. The following formats must be supported: .csv. The statistics mean the info described in the requirement [F9](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#functional-requirements)._
+
+The admin is able to export the statistics at the statistics page, as can be seen from the following image:
+
+![Image 8](https://i.imgsafe.org/443f6ae343.png)
+
+After choosing the beginning date December 1st and end date December 4th, a csv file is automatically downloaded:
+
+![Image 9](https://i.imgsafe.org/444cba0487.png)
+
+When opening the csv file, the following contents can be seen:
+
+![Image 10](https://i.imgsafe.org/445bb0271e.png)
+
+### F13
+
+_Administrating user must be able to open and close the possibility to purchase items._
+
+Even though this worked for some time, due to the changes to the front page we had no time to make this work.
