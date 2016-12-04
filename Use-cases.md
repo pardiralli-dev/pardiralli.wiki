@@ -69,7 +69,6 @@ Please see our [glossary](https://github.com/pardiralli-dev/pardiralli/wiki/Glos
 * **1.** Admin clicks on "Otsing" ("Search").
 * **2.** Admin clicks on the search bar ("Otsi pardinumbrit" ("Search for a duck")) and writes the item’s serial number.
 * **3.** Admin clicks on "Otsi" ("Search").
-    * Alternative: 500 ms after admin has finished typing the item’s serial ID an AJAX request will be sent to the server given that JavaScript is activated in the admin’s browser.
     * Alternative: admin presses the "enter" key.
 * **4.** Table with owner’s first name, last name, phone number and buyer’s email address will appear in one row.
 
