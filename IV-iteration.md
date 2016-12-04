@@ -17,6 +17,7 @@ A regular user can add new owners by clicking the "Lisa omanik" button in the ri
 ###All administrating user pages ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics), [search page](http://pardiralli-heroku.herokuapp.com/search), [settings page](http://pardiralli-heroku.herokuapp.com/settings) and [insertion page](http://pardiralli-heroku.herokuapp.com/insert)) require authentication.
 
 For testing purposes the current username is **part** and the password **donald**. 
+
 **Note.** Currently the login and logout buttons in the top right corner of the pages are not working, authentication is done when the user goes to an admin page. 
 
 ###The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).
