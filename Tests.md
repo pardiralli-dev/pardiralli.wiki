@@ -61,7 +61,7 @@ After choosing the beginning date December 1st and end date December 4th, a csv 
 
 When opening the csv file, the following contents can be seen:
 
-![Image 10](https://i.imgsafe.org/445bb0271e.png)
+![Image 10](https://i.imgsafe.org/44922c94b5.png)
 
 ### F13
 
