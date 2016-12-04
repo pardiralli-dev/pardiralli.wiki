@@ -5,7 +5,7 @@
 ### NF9: CSS files written by developers shall have no more than 5 CSS errors measured by the W3C CSS Validation Service.
 
 We used [this validator](https://jigsaw.w3.org/css-validator/) for CSS validation. 
-As _main.css_ was the only CSS file written by the developers, only that was tested with the validator.
+_main.css_ was the only CSS file written by the developers and thus tested with the validator.
 
 Only the following error for line 285 was given by the validator:
 
