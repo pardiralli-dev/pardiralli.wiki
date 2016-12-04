@@ -19,7 +19,6 @@ F4) Regular users must be able to set an owner for each item by entering the fir
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
 F5) Regular users must be able to enter an email address where the information about the purchase will be sent. 
-* The email address is entered twice for verification.
 * Purchase information sent to the item buyer via email must contain the names of the item owners, their items (serial numbers and prices) and the total sum of the donation.<br />
 [Use case](https://github.com/pardiralli-dev/pardiralli/wiki/Use-cases#use-case-1)
 
