@@ -61,10 +61,6 @@ F12) Administrating user must be able to export the statistics.
 F13) Administrating user must be able to open and close the possibility to purchase items.
 
 
-### _General_
-
-F10) After the item purchase transaction, the Pardiralli web application must receive the buyer's national identification code from the bank.
-
 ### _Nice to have_
 
 F11) Purchase confirmation is sent to the buyer by a SMS. This will make sure that the user receives and sees the information about their purchase.
