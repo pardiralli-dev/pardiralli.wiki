@@ -25,7 +25,7 @@ _Administrating user must be able to search an item’s information on the admin
 
 As we can see from the image below, the administrating user is indeed able to seach for an item's information. Upon inserting the serial number "1", the following info is provided: item owner’s first name, last name and phone number and item buyer's email.
 
-![Image 4](http://pasteboard.co/5NuBV7ztC.png)
+![Image 4](http://imgur.com/a/srBAC)
 
 ### F9
 
