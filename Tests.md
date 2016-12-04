@@ -34,3 +34,14 @@ _Administrating user must see statistics about sales: charts about how many item
 Looking at the image below we can see that on the statistics page there are graphs holding that precise information. The user is able to choose the start and end date for these statistics; for example, after choosing the start date November 1st 2016 and end date December 4th 2016, the following graph is generated:
 
 ![Image 5](https://i.imgsafe.org/43ec9c7445.png)
+
+### F10
+
+_Administrating user must be able to add sold items to the database. (Due to the fact that some items will be sold at the Duck Race just before it begins. Administrating users must be able to add these purchases to the database manually.)_
+
+This the administrating user is able to do at the insertion page. After inserting the information visible below
+
+![Image 6](https://i.imgsafe.org/4423a0887b.png)
+
+the administrator sees the following success message: 
+![Image 7](https://i.imgsafe.org/4423a0887a.png)
