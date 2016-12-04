@@ -1,5 +1,9 @@
 # Manual testing
 
+## Regular user
+
+As we are poor students with no money whatsoever, we decided to hardcode the payment sum to always be 0.01 euros to test the buying process. To manually verify the regular user functional requirements, we conducted a mock payment of 20 euros  with one of the two owners being Ronald Bilius Weasley and the other Quirinus Quirrell. For Ronald, two ducks with a price of 5 euros were bought and for Quirrell one duck with a price of 10 euros was bought. 
+
 ## Administrating user
 
 All of the functional requirements are specified here: [link](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements#administrating-user). Below, each requirement is brought out in its own subsection and specific points of the requirements are in italics.
