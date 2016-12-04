@@ -4,8 +4,7 @@
 
 As we are poor students with no money whatsoever, we decided to hardcode the payment sum to always be 0.01 euros to test the buying process. To manually verify the regular user functional requirements, we conducted a mock payment of 20 euros  with one of the two owners being Ronald Bilius Weasley and the other Quirinus Quirrell. For Ronald, two ducks with a price of 5 euros were bought and for Quirrell one duck with a price of 10 euros was bought. 
 
-Here are screenshots for the buying process:
-
+The screenshots for the buying process can be found [here](http://kodu.ut.ee/~ppaluoja/pardiralli/).
 
 As seen from the previous images, functional requirements F1, F3, F4, partially F5 and F11 are covered: a user was able to buy several items for owners, whose first name, last name and phone number were set to the corresponding items. There was a "Nõustun kasutustingimustega" box for the user to confirm that they have read the terms and conditions of Pardiralli and agree to it. The Swedbank bank link was used to conduct the payment. 
 
