@@ -78,7 +78,7 @@ NF4) After a successful purchase of the item(s) from Pardiralli web store a noti
 
 NF6) The web store shall support the following browsers: MS Edge 13, Firefox 45, Chrome 50, Internet Explorer 9. 
 
-NF7) In case of unsupported POST and GET requests the web store must return HTTP status code 404.
+NF7) In case of unsupported POST and GET requests the web store must show an error page.
 
 NF8) It should take less than a minute for first-time users to enter the required information to buy one item and click on the bank link.
 
