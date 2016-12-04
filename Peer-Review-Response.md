@@ -3,20 +3,12 @@ Note: Comments made by the other team are in italic, our responsees are in norma
 ## Comments
 * _If you write that you have a working CI, why/how is your heroku app out of date?_
 * We have had a bit of a problem with tests throughout the semester; tests that rely on Selenium pass locally but sometimes not on CircleCI and we always did not notice that tests failed on CircleCI.
-
-
 * _Navbar is not uniform (navbar on main page and navbar on search page are different for example)_
 * Fixed.
-
-
 * _Error messages (currently a block of red background and text) could look a lot better._
 * We are also aware of this and we will make error messages more informative.
-
-
 * _Log out button causes an error._
 * Fixed.
-
-
 * _The code style looks pretty good. Only improvement could be in the usage of comments - good code is self-explanatory. If you don't understand what the code does then you should extract some logic into another methods or use better variable names. For example IndexController.java index(Model model) method has too many unnecessary comments._
 * Thanks. While we do see your point, we don’t fully agree. One should always err on the side of caution and rather comment more than less.
 
