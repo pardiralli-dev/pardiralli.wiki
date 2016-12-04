@@ -1,6 +1,15 @@
 Deadline: December 5th 2016
 
 # Release notes
+We have covered all core functional and non-functional requirements, with the exception of [F5](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), details are specified below.  
+In addition to the previous iteration, we have 
+* implemented banklinks
+* implemented authentication for the administrating user
+* changed the style of the application
+* changed the closing and opening of a new race
+* the web store page
+* a mail system
+
 
 
 # Comments
