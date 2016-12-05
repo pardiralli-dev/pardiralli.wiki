@@ -3,7 +3,7 @@ Deadline: December 5th 2016
 # Release notes
 We have covered all core [functional and non-functional requirements](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), with the exception of F5, details are specified below.  
 
-**Important note.** As the private keys necessary for payment transactions are **not** on the domain http://pardiralli.herokuapp.com/ because we cannot store private keys openly, this domain should be used for testing **all other functionalities except for payment**. For testing donating and the functionalities of the main page, web store, please use this domain: pardiralli-heroku.herokuapp.com, where the private keys are stored. The other functionalities are tested on the previous domain because we could not get one banklink to work with authentication. 
+**Important note.** As the private keys necessary for payment transactions are **not** on the domain http://pardiralli.herokuapp.com/ because we cannot store private keys openly, this domain should be used for testing **all other functionalities except for payment**. For testing donating and the functionalities of the main page, web store, please use this domain: http://pardiralli-heroku.herokuapp.com, where the private keys are stored. The other functionalities are tested on the previous domain because we could not get one banklink to work with authentication. 
 
 In addition to the previous iteration, we have done the following.
 
