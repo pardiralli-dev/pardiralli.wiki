@@ -2,11 +2,12 @@ Deadline: December 5th 2016
 
 # Release notes
 We have covered all core [functional and non-functional requirements](https://github.com/pardiralli-dev/pardiralli/wiki/Requirements), with the exception of F5, details are specified below.  
-**Important note.** Currently the working application is on [this](http://pardiralli-heroku.herokuapp.com/) domain and all functionality should be tested here as the previous domain does not have the private keys necessary for the buying process to work.
+
+**Important note.** As the private keys necessary for payment transactions are **not** on the domain http://pardiralli.herokuapp.com/ because we cannot store private keys openly, this domain should be used for testing **all other functionalities except for payment**. For testing donating and the functionalities of the main page, web store, please use this domain: pardiralli-heroku.herokuapp.com, where the private keys are stored. The other functionalities are tested on the previous domain because we could not get one banklink to work with authentication. 
 
 In addition to the previous iteration, we have done the following.
 
-###Banklinks are implemented and the [web store page ](http://pardiralli-heroku.herokuapp.com/) is in place.
+###Banklinks are implemented and the [web store page](http://pardiralli-heroku.herokuapp.com/) is in place.
 
 A regular user can add new owners by clicking the "Lisa omanik" button in the right upper corner of the page. Another "bubble" for entering the required owner's information will appear. The field "Summa", the total amount of the donation, changes according to the number of ducks and their prices chosen by the buyer. In the "Maksja andmed" bubble the buyer can enter their email. Then they will tick the "Nõustun kasutustingimustega" box to agree to the terms and conditions of Pardiralli and click on the "Anneta" button to proceed to the confirmation page, where the purchase information is shown and the user can click on a banklink. 
 
@@ -14,18 +15,18 @@ A regular user can add new owners by clicking the "Lisa omanik" button in the ri
 
 ###The web application style has been changed for all pages.
 
-###All administrating user pages ([statistics page](http://pardiralli-heroku.herokuapp.com/statistics), [search page](http://pardiralli-heroku.herokuapp.com/search), [settings page](http://pardiralli-heroku.herokuapp.com/settings) and [insertion page](http://pardiralli-heroku.herokuapp.com/insert)) require authentication.
+###All administrating user pages ([statistics page](http://pardiralli.herokuapp.com/statistics), [search page](http://pardiralli.herokuapp.com/search), [settings page](http://pardiralli.herokuapp.com/settings) and [insertion page](http://pardiralli.herokuapp.com/insert)) require authentication.
 
 For testing purposes the current username is **part** and the password **donald**. 
 
-**Note.** Currently the login and logout buttons in the top right corner of the pages are not working, authentication is done when the user goes to an admin page. 
+Admin can log in by either going to an admin page, where authentication is required before accessing its content or going to the [main page](http://pardiralli.herokuapp.com/) and clicking on the "Logi sisse" button on the top right corner of the page. Then, while on the admin pages, the user can click on the "Logi välja" button on the top right corner of the page to log out. 
 
-###The opening and closing a race is now done on the [settings page](http://pardiralli-heroku.herokuapp.com/settings).
+###The opening and closing a race is now done on the [settings page](http://pardiralli.herokuapp.com/settings).
 
-When the admin tries to enter a race when another race is currently opened, an error message is displayed and entering is prohibited. Information about the current race is also shown on the page. When clicking on the name of the race, a chart similar to the one on the [statistics page](http://pardiralli-heroku.herokuapp.com/statistics) is displayed. The additional information about the race is under "Täpsustus". The race can be closed by clicking on the "Sulge" button. By closing the race, the web store is also closed. 
+When the admin tries to enter a race when another race is currently opened, an error message is displayed and entering is prohibited. Information about the current race is also shown on the page. When clicking on the name of the race, a chart similar to the one on the [statistics page](http://pardiralli.herokuapp.com/statistics) is displayed. The additional information about the race is under "Täpsustus". A race can be opened by clicking the "Ava" button and closed by clicking the "Sulge" button. 
 
 
-# Comments
+# Other notes
 
 ## Build process
 
