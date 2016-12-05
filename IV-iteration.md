@@ -7,9 +7,11 @@ We have covered all core [functional and non-functional requirements](https://gi
 
 In addition to the previous iteration, we have done the following.
 
-###Banklinks are implemented and the [web store page](http://pardiralli-heroku.herokuapp.com/) is in place.
+###Banklinks are implemented on this page: http://pardiralli-heroku.herokuapp.com/.
 
-A regular user can add new owners by clicking the "Lisa omanik" button in the right upper corner of the page. Another "bubble" for entering the required owner's information will appear. The field "Summa", the total amount of the donation, changes according to the number of ducks and their prices chosen by the buyer. In the "Maksja andmed" bubble the buyer can enter their email. Then they will tick the "Nõustun kasutustingimustega" box to agree to the terms and conditions of Pardiralli and click on the "Anneta" button to proceed to the confirmation page, where the purchase information is shown and the user can click on a banklink. 
+For testing purposes, we have hardcoded the payment transaction sum to always be 0.01 euros, whatever the donation sum chosen by the buyer.
+
+A regular user can add new owners by clicking the "Lisa omanik" button in the right upper corner of the page. Another "bubble" for entering the required owner's information will appear. The field "Summa", the total amount of the donation, changes according to the number of ducks and their prices chosen by the buyer. In the "Maksja andmed" bubble the buyer can enter their email. Then they will tick the "Nõustun kasutustingimustega" box to agree to the terms and conditions of Pardiralli and click on the "Anneta" button to proceed to the confirmation page, where the purchase information is shown and the user can click on a banklink. After a successful transaction the user is directed to a page where their purchase information is displayed with the transaction ID ("Tehingu nr"). 
 
 **Important note.** Currently we have a working mail system to send confirmation emails but we cannot use it as Google has blocked Heroku. 
 
