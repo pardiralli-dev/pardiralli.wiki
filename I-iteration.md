@@ -1,4 +1,3 @@
-#### I iteration
 Deadline: September 26th 2016
 
 Pages related to the 1st iteration:
