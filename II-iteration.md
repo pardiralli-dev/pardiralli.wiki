@@ -1,5 +1,3 @@
-### II iteration
-
 Deadline: October 16th 2016
 
 ### Release notes
